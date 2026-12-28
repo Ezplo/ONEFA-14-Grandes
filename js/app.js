@@ -24,12 +24,14 @@
     themeControl.innerHTML = '<button type="button" class="theme-switcher__button" data-theme="dark" aria-pressed="true">Modo oscuro</button><button type="button" class="theme-switcher__button" data-theme="light" aria-pressed="false">Modo claro</button>';
     const savedTheme = safeStorage.get('onefa-theme', 'dark');
     document.documentElement.classList.toggle('theme-light', savedTheme === 'light');
+    document.documentElement.classList.toggle('theme-dark', savedTheme === 'dark');
     themeControl.querySelectorAll('button').forEach(button => {
       const active = button.dataset.theme === savedTheme;
       button.setAttribute('aria-pressed', String(active));
       button.addEventListener('click', () => {
         const theme = button.dataset.theme;
         document.documentElement.classList.toggle('theme-light', theme === 'light');
+        document.documentElement.classList.toggle('theme-dark', theme === 'dark');
         themeControl.querySelectorAll('button').forEach(option => option.setAttribute('aria-pressed', String(option === button)));
         safeStorage.set('onefa-theme', theme);
       });
