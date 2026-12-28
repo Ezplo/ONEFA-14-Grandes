@@ -1393,3 +1393,89 @@ nav a:active {
         white-space: normal;
     }
 }
+
+
+/* TEMAS EXPLÍCITOS: el selector prevalece sobre la preferencia del sistema */
+.theme-dark body {
+    background-color: #121820;
+    color: #E7EAED;
+}
+.theme-dark section,
+.theme-dark aside {
+    background-color: #1C2731;
+    border-color: #34414D;
+    color: #E7EAED;
+}
+.theme-dark h2,
+.theme-dark .standings-title,
+.theme-dark .standings__title {
+    color: #F3F5F6;
+}
+.theme-dark article p,
+.theme-dark article small,
+.theme-dark small {
+    color: #B8C0C8;
+}
+.theme-dark .team-list li {
+    border-bottom-color: #34414D;
+}
+.theme-dark .team-list li:first-child {
+    color: #F5D76E;
+}
+.theme-dark .team-list li:nth-child(even) {
+    background-color: #26333E;
+}
+.theme-dark .standings-tools {
+    background: #1B2932;
+    border-color: #52645B;
+    border-left-color: #63C49B;
+    color: #F3F4F2;
+}
+.theme-dark .standings-tools label {
+    color: #F3F4F2;
+}
+.theme-dark .standings-tools__status {
+    color: #D5DED9;
+}
+.theme-dark .standings-tools select {
+    background: #101820;
+    border-color: #AAB8B1;
+    color: #FFFFFF;
+}
+.theme-dark .theme-switcher__button {
+    background: #1B2932;
+    color: #FFFFFF;
+    border-color: #F5D76E;
+}
+.theme-dark .theme-switcher__button[aria-pressed="true"] {
+    background: #F5D76E;
+    color: #17232B;
+}
+.theme-dark .standings-table {
+    background: #1C2731;
+    color: #E7EAED;
+}
+.theme-dark .standings-table tbody tr:not(.standings-table__row--gold):not(.standings-table__row--silver):not(.standings-table__row--bronze) td {
+    background: #1C2731;
+    color: #E7EAED;
+    border-bottom-color: #34414D;
+}
+.theme-dark .standings-table tbody tr:nth-child(even):not(.standings-table__row--gold):not(.standings-table__row--silver):not(.standings-table__row--bronze) td {
+    background: #26333E;
+}
+
+/* El tema claro también prevalece sobre el modo oscuro del sistema */
+.theme-light section,
+.theme-light aside {
+    background-color: #FFFFFF;
+    border-color: #E1E4E8;
+    color: #202B36;
+}
+.theme-light h2 { color: #101820; }
+.theme-light article p { color: #4D5965; }
+.theme-light article small,
+.theme-light small { color: #596675; }
+.theme-light .team-list li:first-child { color: #725700; }
+.theme-light .team-list li:nth-child(even) { background-color: #F3F4F2; }
+.theme-light .standings-title,
+.theme-light .standings__title { color: #17232B; }
